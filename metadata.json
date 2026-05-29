@@ -1,0 +1,6 @@
+{
+  "name": "Onboard Ticket Vending Machine Deck",
+  "description": "An interactive, highly polished presentation deck and simulator explaining the Onboard General Compartment Ticket Vending Machine (OGCTVM) for passenger benefits and railway revenue maximization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
